@@ -1,0 +1,68 @@
+/* Main section */
+.destinations {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #43cea2, #185a9d);
+  min-height: 100vh;
+  text-align: center;
+  color: #fff;
+}
+
+/* Heading */
+.destinations h2 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+/* Cards grid */
+.destination-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Individual card */
+.card {
+  background: #fff;
+  color: #333;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 280px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+/* Hover animation */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Image inside card */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Title under image */
+.card h3 {
+  font-size: 1.4rem;
+  padding: 15px 0;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .destination-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
